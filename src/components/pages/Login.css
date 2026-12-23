@@ -1,0 +1,45 @@
+    .login {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 1.5rem;
+    background: #e6e1eb;
+}
+
+.login__card {
+    width: min(22rem, 100%);
+    display: grid;
+    gap: 1rem;
+    padding: 2rem;
+    background: #f6f5f0;
+    border: 1.5px solid #312c36;
+    border-radius: 1.5rem;
+}
+
+.login__card input {
+    padding: 0.7rem 1rem;
+    font: inherit;
+    border: 1.5px solid #312c36;
+    border-radius: 0.75rem;
+}
+
+.login__card button {
+    padding: 0.8rem;
+    border: 0;
+    border-radius: 2rem;
+    background: #312c36;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.login__card p {
+    margin: 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.login__card a {
+    font-weight: 600;
+    text-decoration: underline;
+}

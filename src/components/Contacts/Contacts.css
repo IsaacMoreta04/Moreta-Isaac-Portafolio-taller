@@ -1,0 +1,8 @@
+.contacts{
+    background-color: red;
+}
+.contacts__title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

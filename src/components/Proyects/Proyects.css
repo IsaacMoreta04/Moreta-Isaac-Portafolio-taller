@@ -1,0 +1,9 @@
+.proyects{
+    background-color: skyblue;
+}
+
+.proyects__title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
